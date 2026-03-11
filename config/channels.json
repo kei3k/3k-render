@@ -1,0 +1,51 @@
+{
+  "channels": [
+    {
+      "id": "riot-track-lab",
+      "name": "Riot Track Lab",
+      "style": "punk rock",
+      "enabled": true,
+      "target_timezone": "America/New_York",
+      "camofox_identity_id": "riot-track-lab",
+      "proxy_config": {
+        "host": "",
+        "port": 0,
+        "user": "",
+        "pass": ""
+      },
+      "credentials": {
+        "type": "individual",
+        "credentials_file": "config/credentials/riot-track-lab.json",
+        "token_file": "config/tokens/riot-track-lab.pickle"
+      },
+      "schedule": {
+        "videos_per_day": 1,
+        "golden_hours": [
+          19,
+          20
+        ],
+        "videos_per_week": 7,
+        "preferred_hours": [
+          10,
+          14,
+          18
+        ]
+      },
+      "suno_settings": {
+        "genre": "punk rock, energetic, rebellious",
+        "remix_style": "aggressive guitar, fast drums"
+      },
+      "youtube_settings": {
+        "channel_id": "",
+        "default_tags": [
+          "punk rock",
+          "rock music",
+          "alternative",
+          "indie rock"
+        ],
+        "description_template": "🎸 {title}\n\n#PunkRock #RockMusic #RiotTrackLab",
+        "category_id": "10"
+      }
+    }
+  ]
+}

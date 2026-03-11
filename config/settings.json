@@ -1,0 +1,46 @@
+{
+  "paths": {
+    "tools_root": "./tools",
+    "trending_tool": "./tools/3K-yt-trending",
+    "trending_output": "./tools/3K-yt-trending/output/downloads",
+    "suno_tool": "./tools/3K-Sunoty",
+    "grok_tool": "./tools/3K-Auto-Grok",
+    "youtube_tool": "./tools/3K-Youtube-Master",
+    "output_root": "./output"
+  },
+  "defaults": {
+    "timeout_seconds": 300,
+    "retry_attempts": 3,
+    "parallel_channels": 1
+  },
+  "suno": {
+    "user_data_dir": "./tools/3K-Sunoty/chrome_profile",
+    "headless": false,
+    "wait_for_login": true
+  },
+  "gemini_api_key": "",
+  "selenium": {
+    "headless": false,
+    "chrome_profile": "./tools/3K-Auto-Grok/Profiles/1"
+  },
+  "post_manager": {
+    "central_schedule_path": "./schedule/central_schedule.json",
+    "shared_path": "",
+    "min_gap_minutes": 30,
+    "default_golden_hours": [
+      10,
+      14,
+      18,
+      19,
+      20
+    ],
+    "max_videos_per_channel_per_day": 2
+  },
+  "camofox": {
+    "server_url": "http://localhost:9377",
+    "server_dir": "./tools/camofox-browser",
+    "headless": false,
+    "upload_timeout": 300,
+    "api_key": ""
+  }
+}

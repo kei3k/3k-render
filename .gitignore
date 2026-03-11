@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+*.pyo
+logs/
+output/
+temp/
+schedule/
+*.log
+*.lock
+*.tmp
+node_modules/
+Profiles/
+ChromeProfile/
+*.mp4
+*.wav
+*.mp3
+.env

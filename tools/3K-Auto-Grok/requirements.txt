@@ -1,0 +1,12 @@
+google-genai
+pillow
+requests
+pandas
+openpyxl
+selenium
+undetected-chromedriver
+setuptools
+moviepy
+opencv-python
+numpy<2
+scikit-image

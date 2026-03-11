@@ -1,0 +1,24 @@
+HƯỚNG DẪN SỬ DỤNG TOOL 3K AUTO GROK
+======================================
+
+1. CÀI ĐẶT
+   - Cài Python 3.10 trở lên.
+   - Chạy lệnh cài thư viện: 
+     pip install -r requirements.txt
+
+2. CẤU HÌNH
+   - Mở file `config.json` (nếu có) hoặc để tool tự tạo.
+   - API Key Gemini: Nhập trên giao diện tool.
+
+3. CHẠY TOOL
+   - Click đúp vào file `Start_Tool_FINAL.bat` để chạy.
+
+4. TÍNH NĂNG
+   - Automation Grok: Tạo video tự động từ ảnh có sẵn.
+   - Tạo Ảnh Nâng Cao: Tạo ảnh từ text + làm video luôn.
+   - Batch Mode: Hỗ trợ Excel, CSV, Google Sheet Link.
+   - Manual Login: Setup profile đăng nhập 1 lần dùng mãi mãi.
+
+LƯU Ý:
+   - Nếu lỗi Chrome: Bấm nút Stop hoặc chạy lại file browser_setup.py để fix.
+   - Google Sheet: Cần share quyền "Anyone with the link".
